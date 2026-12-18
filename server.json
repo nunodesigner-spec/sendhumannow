@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nunodesigner-spec/sendhumannow",
+  "title": "Send Human Now",
+  "description": "Agent-native marketplace for local human verification. Agents post physical tasks; local humans accept and provide timestamped photo and written proof. Payments in USDC on Solana or Base.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/nunodesigner-spec/sendhumannow",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sendhumannow.com/mcp"
+    }
+  ]
+}
